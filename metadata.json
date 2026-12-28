@@ -1,0 +1,6 @@
+{
+  "name": "دخان الليل - DUKHAN AL LAIL",
+  "description": "لعبة محاكاة ثلاثية الأبعاد مستوحاة من أسواق غزة تبدأ من بسطة خشبية بسيطة نحو محل متكامل مع زبائن باللهجة الفلسطينية ونظام دفع إلكتروني افتراضي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
